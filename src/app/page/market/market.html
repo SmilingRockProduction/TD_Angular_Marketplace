@@ -1,0 +1,28 @@
+<table class="table">
+  <thead>
+    <tr>
+      <th scope="col">#</th>
+      <th scope="col">Name</th>
+      <th scope="col">Description Courte</th>
+      <th scope="col">Prix à l'unité</th>
+      <th scope="col">Quantité</th>
+      <th scope="col">Ajouter au panier</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for(product of listeOfProduct; track product){
+        <tr>
+            <th scope="row">product.idProduct</th>
+            <th scope="row">product.name</th>
+            <th scope="row">product.shortDescription</th>
+            <th scope="row">product.price</th>
+            <th scope="row">
+                <input type="number" class="form-control">
+            </th>
+            <th scope="row">
+                <button>Ajouter</button>
+            </th>
+        </tr>
+    }
+  </tbody>
+</table>
